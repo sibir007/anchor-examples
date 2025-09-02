@@ -1,7 +1,7 @@
 use anchor_lang::prelude::*;
-use solana_program::pubkey;
+use anchor_lang::solana_program::pubkey;
 
-declare_id!("EctM2BxTHWrWcuG8wJahLUB1EfKHmpp2Q5Y81oTZhNEV");
+declare_id!("BBMPRCP9KLc36zBvgy3ubYUDyktNLgHokHSHctTRNXAm");
 
 // Hardcoded pubkey for the address constraint example
 const HARDCODED_PUBKEY: Pubkey = pubkey!("EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v");
@@ -50,6 +50,7 @@ pub struct Update<'info> {
     pub existing_account: Account<'info, DataAccount>,
     pub system_program: Program<'info, System>,
 }
+
 
 #[derive(Accounts)]
 pub struct HardcodedAddress<'info> {

@@ -1,0 +1,8 @@
+{
+    "rust-analyzer.linkedProjects": [
+
+        "./account-constraints/close/Cargo.toml",
+        "./solana-program-examples/tokens/nft-minter/anchor/Cargo.toml",
+        "./solana-program-examples/tokens/nft-minter/native/Cargo.toml"
+    ]
+}

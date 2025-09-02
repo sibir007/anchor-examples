@@ -1,17 +1,17 @@
 [toolchain]
 
 [features]
-seeds = false
+resolution = true
 skip-lint = false
 
 [programs.localnet]
-example = "EctM2BxTHWrWcuG8wJahLUB1EfKHmpp2Q5Y81oTZhNEV"
+example = "BBMPRCP9KLc36zBvgy3ubYUDyktNLgHokHSHctTRNXAm"
 
 [registry]
 url = "https://api.apr.dev"
 
 [provider]
-cluster = "Localnet"
+cluster = "localnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]
