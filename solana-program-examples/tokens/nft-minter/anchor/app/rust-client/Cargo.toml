@@ -1,0 +1,11 @@
+[package]
+name = "rust-client"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anchor-client = { version = "0.31.1", features = ["async"] }
+anchor-lang = "0.31.1"
+anyhow = "1.0.99"
+solana-system-interface = { version = "2.0.0", features = ["bincode"] }
+tokio = { version = "1.47.1", features = ["full"] }

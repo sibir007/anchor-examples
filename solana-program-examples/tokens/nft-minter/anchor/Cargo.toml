@@ -1,5 +1,6 @@
 [workspace]
 members = [
+     "app/rust-client",
     "programs/nft-minter-anchor"
 ]
 resolver = "2"

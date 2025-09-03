@@ -27,8 +27,8 @@ describe('NFT Minter', () => {
       .mintNft(metadata.name, metadata.symbol, metadata.uri)
       .accounts({
         payer: payer.publicKey,
-        mintAccount: mintKeypair.publicKey,
-        associatedTokenAccount: associatedTokenAccountAddress,
+        mintAccount: mintKeypair.publicKey
+        // associatedTokenAccount: associatedTokenAccountAddress,
       })
       .signers([mintKeypair])
       .rpc({ skipPreflight: true });
